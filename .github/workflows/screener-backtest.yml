@@ -1,0 +1,24 @@
+name: Screener backtest (manual)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: pip install -r screener/requirements.txt
+      - name: Download 2-year history
+        working-directory: screener
+        run: python fetch.py
+      - name: Backtest summary
+        working-directory: screener
+        run: python backtest.py
