@@ -4,6 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>bullr.si — শেয়ার বাজার শিখুন</title>
+<meta name="description" content="ঢাকা স্টক এক্সচেঞ্জ (DSE) সম্পর্কে বাংলায় শিখুন। দৈনিক বাজারের তথ্য, RSI, MACD, PE, EPS, ডিভিডেন্ড ও স্টপ লসের সহজ ব্যাখ্যা। বিনামূল্যে, শুধু শিক্ষার জন্য।">
+<meta property="og:title" content="bullr.si — শেয়ার বাজার শিখুন">
+<meta property="og:description" content="DSE-র দৈনিক তথ্য ও শেয়ার বাজারের মৌলিক বিষয় বাংলায় শিখুন। বিনামূল্যে, শুধু শিক্ষামূলক।">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bullr.si">
+<meta property="og:locale" content="bn_BD">
+<meta name="twitter:card" content="summary">
 <style>
   :root { --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8; --accent:#22c55e; --warn:#f59e0b; }
   * { box-sizing: border-box; }
@@ -54,6 +61,18 @@
     <div class="card"><span class="tag">ধারণা</span>
       <h3>ভলিউম</h3>
       <p>কতগুলো শেয়ার হাত বদল হলো। দামের সাথে ভলিউম বাড়লে চলমান প্রবণতার পেছনে শক্তি থাকতে পারে।</p></div>
+    <div class="card"><span class="tag">মৌলিক বিশ্লেষণ</span>
+      <h3>PE (প্রাইস-টু-আর্নিংস)</h3>
+      <p>শেয়ারের দাম প্রতি শেয়ারের আয়ের কত গুণ, তার অনুপাত। একই খাতের কোম্পানিগুলোর PE তুলনা করে বোঝা যায় কোনটি কতটা দামি মনে হচ্ছে। তবে PE একা যথেষ্ট নয়।</p></div>
+    <div class="card"><span class="tag">মৌলিক বিশ্লেষণ</span>
+      <h3>EPS (প্রতি শেয়ারের আয়)</h3>
+      <p>কোম্পানির মোট মুনাফাকে মোট শেয়ার সংখ্যা দিয়ে ভাগ করলে যা পাওয়া যায়। সময়ের সাথে EPS বাড়লে কোম্পানির আয় বাড়ছে বলে ধরা হয়।</p></div>
+    <div class="card"><span class="tag">মৌলিক বিশ্লেষণ</span>
+      <h3>ডিভিডেন্ড</h3>
+      <p>কোম্পানি তার মুনাফা থেকে শেয়ারহোল্ডারদের যে অংশ দেয়। নগদ ডিভিডেন্ড ও বোনাস শেয়ার দুটিই হতে পারে। কবে ডিভিডেন্ড ঘোষণা হলো তা কোম্পানির ঘোষণায় দেখা যায়।</p></div>
+    <div class="card"><span class="tag">বাজারের নিয়ম</span>
+      <h3>DSE-র ট্রেডিংয়ের সময়</h3>
+      <p>DSE সাধারণত রবিবার থেকে বৃহস্পতিবার, সকাল ১০টা থেকে দুপুর ২টা ৫০ মিনিট পর্যন্ত খোলা থাকে। শুক্র ও শনিবার বন্ধ। সময়সূচি পরিবর্তন হতে পারে, তাই DSE-র ঘোষণা দেখে নিন।</p></div>
     <div class="card"><span class="tag">ঝুঁকি ব্যবস্থাপনা</span>
       <h3>স্টপ লস</h3>
       <p>কতটা ক্ষতি মেনে নেবেন তা আগে ঠিক করা। এটি না থাকলে ছোট ক্ষতি বড় ক্ষতিতে রূপ নিতে পারে।</p></div>
@@ -82,7 +101,7 @@ function render(filter='') {
     '<thead><tr>' + cols.map(c => `<th>${c}</th>`).join('') + '</tr></thead>' +
     '<tbody>' + shown.map(r => '<tr>' + cols.map(c => `<td>${r[c] ?? ''}</td>`).join('') + '</tr>').join('') + '</tbody>';
 }
- 
+
 fetch('data/market.json', {cache: 'no-store'})
   .then(r => r.json())
   .then(d => {
