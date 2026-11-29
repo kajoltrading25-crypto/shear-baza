@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>bullr.si — শেয়ার বাজার শিখুন</title>
+<style>
+  :root { --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8; --accent:#22c55e; --warn:#f59e0b; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "Noto Sans Bengali", "Segoe UI", sans-serif; background:var(--bg); color:var(--text); line-height:1.7; }
+  header, main, footer { max-width: 1000px; margin: 0 auto; padding: 16px; }
+  h1 { font-size: 1.8rem; margin: .5rem 0; }
+  h2 { border-bottom: 1px solid #334155; padding-bottom: 6px; margin-top: 2rem; }
+  .card { background:var(--card); border-radius:12px; padding:16px; margin:12px 0; }
+  .notice { border-left:4px solid var(--warn); }
+  .muted { color: var(--muted); font-size: .92rem; }
+  input[type=search] { width:100%; padding:10px; border-radius:8px; border:1px solid #334155; background:#0b1220; color:var(--text); font-size:1rem; }
+  .table-wrap { overflow-x:auto; max-height: 480px; overflow-y:auto; border-radius:8px; }
+  table { border-collapse: collapse; width:100%; font-size:.9rem; }
+  th, td { padding: 6px 10px; border-bottom: 1px solid #334155; text-align:left; white-space:nowrap; }
+  th { position: sticky; top:0; background:#0b1220; }
+  .grid { display:grid; gap:12px; grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); }
+  .tag { display:inline-block; background:#0b1220; border-radius:999px; padding:2px 10px; font-size:.8rem; color:var(--accent); }
+  footer { color: var(--muted); font-size: .85rem; border-top: 1px solid #334155; margin-top: 3rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>bullr.si</h1>
+  <p class="muted">শেয়ার বাজার বোঝার জন্য একটি শিক্ষামূলক জায়গা। এখানে কোনো কেনা-বেচার পরামর্শ দেওয়া হয় না।</p>
+</header>
+
+<main>
+  <div class="card notice">
+    <strong>গুরুত্বপূর্ণ:</strong> এই সাইটের ডেটা অফিশিয়াল রিয়েল-টাইম ফিড নয় এবং বিলম্বিত বা অসম্পূর্ণ হতে পারে। এটি শুধু শেখার জন্য। এখানকার কোনো তথ্যের ভিত্তিতে টাকা বিনিয়োগ করার আগে একজন লাইসেন্সপ্রাপ্ত পরামর্শকের সাথে কথা বলুন। শেয়ার বাজারে পুরো মূলধন হারানোর ঝুঁকি থাকে।
+  </div>
+
+  <h2>বাজারের ডেটা</h2>
+  <p class="muted" id="status">ডেটা লোড হচ্ছে…</p>
+  <input type="search" id="search" placeholder="স্টক কোড বা যেকোনো শব্দ দিয়ে খুঁজুন, যেমন: GP">
+  <div class="card table-wrap"><table id="table"></table></div>
+
+  <h2>শেখার বিষয়</h2>
+  <div class="grid">
+    <div class="card"><span class="tag">ইন্ডিকেটর</span>
+      <h3>মুভিং অ্যাভারেজ (MA)</h3>
+      <p>নির্দিষ্ট দিনের গড় দাম। দাম এর উপরে থাকলে সাধারণত ইতিবাচক প্রবণতা ধরা হয়। কিন্তু এটি ভবিষ্যৎ নিশ্চিত করে না।</p></div>
+    <div class="card"><span class="tag">ইন্ডিকেটর</span>
+      <h3>RSI</h3>
+      <p>০ থেকে ১০০-র মধ্যে একটি সূচক। ৭০-এর উপরে থাকলে অতিরিক্ত কেনা, ৩০-এর নিচে থাকলে অতিরিক্ত বেচা হওয়ার ইঙ্গিত দিতে পারে।</p></div>
+    <div class="card"><span class="tag">ইন্ডিকেটর</span>
+      <h3>MACD</h3>
+      <p>দুটি মুভিং অ্যাভারেজের পার্থক্য থেকে গতির পরিবর্তন বোঝার চেষ্টা। শুধু একটি সংকেতে সিদ্ধান্ত নেওয়া ঝুঁকিপূর্ণ।</p></div>
+    <div class="card"><span class="tag">ধারণা</span>
+      <h3>ভলিউম</h3>
+      <p>কতগুলো শেয়ার হাত বদল হলো। দামের সাথে ভলিউম বাড়লে চলমান প্রবণতার পেছনে শক্তি থাকতে পারে।</p></div>
+    <div class="card"><span class="tag">ঝুঁকি ব্যবস্থাপনা</span>
+      <h3>স্টপ লস</h3>
+      <p>কতটা ক্ষতি মেনে নেবেন তা আগে ঠিক করা। এটি না থাকলে ছোট ক্ষতি বড় ক্ষতিতে রূপ নিতে পারে।</p></div>
+    <div class="card"><span class="tag">ঝুঁকি ব্যবস্থাপনা</span>
+      <h3>বৈচিত্র্য</h3>
+      <p>এক জায়গায় সব টাকা না রেখে বিভিন্ন খাতে ভাগ করে রাখা। কমিশন ও কর বাদ দিয়ে লাভ-ক্ষতি হিসাব করাও জরুরি।</p></div>
+  </div>
+</main>
+
+<footer>
+  <p>ডেটার উৎস: dsebd.org (অনানুষ্ঠানিক সংগ্রহ)। এই সাইট ঢাকা স্টক এক্সচেঞ্জের সাথে অনুমোদিত নয়। সব তথ্য শুধু শিক্ষার উদ্দেশ্যে। এটি বিনিয়োগ পরামর্শ নয়।</p>
+  <p>© bullr.si</p>
+</footer>
+
+<script>
+let rows = [];
+const table = document.getElementById('table');
+const status = document.getElementById('status');
+
+function render(filter='') {
+  if (!rows.length) { table.innerHTML = ''; return; }
+  const cols = Object.keys(rows[0]);
+  const q = filter.trim().toLowerCase();
+  const shown = rows.filter(r => !q || Object.values(r).some(v => String(v).toLowerCase().includes(q)));
+  table.innerHTML =
+    '<thead><tr>' + cols.map(c => `<th>${c}</th>`).join('') + '</tr></thead>' +
+    '<tbody>' + shown.map(r => '<tr>' + cols.map(c => `<td>${r[c] ?? ''}</td>`).join('') + '</tr>').join('') + '</tbody>';
+}
+
+fetch('data/market.json', {cache: 'no-store'})
+  .then(r => r.json())
+  .then(d => {
+    rows = d.stocks || [];
+    const sample = d.status === 'sample' ? ' (নমুনা ডেটা, আসল ডেটা এখনও আসেনি)' : '';
+    status.textContent = `সর্বশেষ আপডেট: ${d.updated_at || 'জানা নেই'} — ${rows.length}টি সারি${sample}`;
+    render();
+  })
+  .catch(() => { status.textContent = 'ডেটা লোড করা যায়নি।'; });
+
+document.getElementById('search').addEventListener('input', e => render(e.target.value));
+</script>
+</body>
+</html>

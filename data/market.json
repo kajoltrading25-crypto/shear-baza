@@ -1,0 +1,9 @@
+{
+  "status": "sample",
+  "updated_at": "এখনও আপডেট হয়নি",
+  "source": "sample",
+  "delayed": true,
+  "stocks": [
+    {"Trading Code": "EXAMPLE", "LTP": 0, "Change": 0, "Volume": 0}
+  ]
+}
