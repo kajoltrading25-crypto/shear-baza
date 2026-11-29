@@ -82,7 +82,7 @@ function render(filter='') {
     '<thead><tr>' + cols.map(c => `<th>${c}</th>`).join('') + '</tr></thead>' +
     '<tbody>' + shown.map(r => '<tr>' + cols.map(c => `<td>${r[c] ?? ''}</td>`).join('') + '</tr>').join('') + '</tbody>';
 }
-
+ 
 fetch('data/market.json', {cache: 'no-store'})
   .then(r => r.json())
   .then(d => {
