@@ -2,7 +2,7 @@ import datetime as dt
 import sys
 from pathlib import Path
 
-from bdshare import get_hist_data
+from bdshare import get_basic_hist_data
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "history"
@@ -20,7 +20,13 @@ def main():
     start = end - dt.timedelta(days=365 * YEARS)
     for code in codes:
         try:
-            df = get_hist_data(start.isoformat(), end.isoformat(), code)
+            df = get_basic_hist_data(start.isoformat(), end.isoformat(), code)
+            if df is None or len(df) == 0:
+                raise ValueError("কোনো ডেটা নেই")
+            df = df.reset_index()
+            df.columns = [str(c).strip().lower() for c in df.columns]
+            if "date" not in df.columns:
+                raise ValueError(f"date কলাম নেই, পাওয়া গেছে: {list(df.columns)}")
             df.to_csv(OUT / f"{code}.csv", index=False)
             print(f"{code}: {len(df)} সারি সংরক্ষিত")
         except Exception as e:
