@@ -1,10 +1,21 @@
 {
  "status": "live-ish",
- "updated_at": "2026-11-30 02:14:17 (ঢাকা সময়)",
+ "updated_at": "2026-11-30 20:47:28 (ঢাকা সময়)",
  "source": "dsebd.org via bdshare (unofficial, may be delayed)",
  "delayed": true,
  "stocks": [],
  "indices": [
+  {
+   "Date": "30-11-2026",
+   "Total Trade": 232439,
+   "Total Volume": 284443897,
+   "Total Value (mn)": 9180.782,
+   "Total Market Cap. (mn)": 3417093.79,
+   "DSEX Index": 6720949.302,
+   "DSES Index": 5564.25893,
+   "DS30 Index": 1068.28072,
+   "DGEN Index": 2103.2414
+  },
   {
    "Date": "29-11-2026",
    "Total Trade": 218908,
@@ -323,17 +334,6 @@
    "DSES Index": 5433.17994,
    "DS30 Index": 1072.38311,
    "DGEN Index": 2090.51039
-  },
-  {
-   "Date": "15-10-2026",
-   "Total Trade": 162437,
-   "Total Volume": 162107049,
-   "Total Value (mn)": 4996.899,
-   "Total Market Cap. (mn)": 3388147.972,
-   "DSEX Index": 6841079.306,
-   "DSES Index": 5452.05858,
-   "DS30 Index": 1077.95857,
-   "DGEN Index": 2096.50979
   }
  ],
  "errors": [
