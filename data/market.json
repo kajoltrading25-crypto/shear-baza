@@ -1,24 +1,24 @@
 {
  "status": "live-ish",
- "updated_at": "2026-12-15 02:17:41 (ঢাকা সময়)",
+ "updated_at": "2026-12-15 13:02:26 (ঢাকা সময়)",
  "source": "dsebd.org via bdshare (unofficial, may be delayed)",
  "delayed": true,
  "stocks": [
   {
    "symbol": "1JANATAMF",
-   "ltp": 3.3
+   "ltp": 3.2
   },
   {
    "symbol": "1STPRIMFMF",
-   "ltp": 33.5
+   "ltp": 33.2
   },
   {
    "symbol": "AAMRANET",
-   "ltp": 19.1
+   "ltp": 19.6
   },
   {
    "symbol": "AAMRATECH",
-   "ltp": 15.4
+   "ltp": 15.2
   },
   {
    "symbol": "ABB1STMF",
@@ -26,27 +26,27 @@
   },
   {
    "symbol": "ABBANK",
-   "ltp": 4.0
+   "ltp": 4.1
   },
   {
    "symbol": "ACFL",
-   "ltp": 27.2
+   "ltp": 26.3
   },
   {
    "symbol": "ACI",
-   "ltp": 166.7
+   "ltp": 169.0
   },
   {
    "symbol": "ACIFORMULA",
-   "ltp": 134.8
+   "ltp": 135.5
   },
   {
    "symbol": "ACMELAB",
-   "ltp": 79.7
+   "ltp": 79.9
   },
   {
    "symbol": "ACMEPL",
-   "ltp": 24.9
+   "ltp": 24.5
   },
   {
    "symbol": "ACTIVEFINE",
@@ -54,11 +54,11 @@
   },
   {
    "symbol": "ADNTEL",
-   "ltp": 63.9
+   "ltp": 63.3
   },
   {
    "symbol": "ADVENT",
-   "ltp": 13.3
+   "ltp": 13.6
   },
   {
    "symbol": "AFCAGRO",
@@ -66,35 +66,35 @@
   },
   {
    "symbol": "AFTABAUTO",
-   "ltp": 26.6
+   "ltp": 26.3
   },
   {
    "symbol": "AGNISYSL",
-   "ltp": 29.4
+   "ltp": 29.5
   },
   {
    "symbol": "AGRANINS",
-   "ltp": 38.1
+   "ltp": 39.1
   },
   {
    "symbol": "AIBL1STIMF",
-   "ltp": 6.8
+   "ltp": 6.6
   },
   {
    "symbol": "AIL",
-   "ltp": 22.9
+   "ltp": 25.1
   },
   {
    "symbol": "AL-HAJTEX",
-   "ltp": 87.2
+   "ltp": 86.5
   },
   {
    "symbol": "ALARABANK",
-   "ltp": 14.5
+   "ltp": 14.7
   },
   {
    "symbol": "ALIF",
-   "ltp": 4.3
+   "ltp": 4.5
   },
   {
    "symbol": "ALLTEX",
@@ -102,43 +102,43 @@
   },
   {
    "symbol": "AMANFEED",
-   "ltp": 30.0
+   "ltp": 30.1
   },
   {
    "symbol": "AMBEEPHA",
-   "ltp": 689.3
+   "ltp": 689.0
   },
   {
    "symbol": "AMCL(PRAN)",
-   "ltp": 207.3
+   "ltp": 210.7
   },
   {
    "symbol": "ANLIMAYARN",
-   "ltp": 32.9
+   "ltp": 33.4
   },
   {
    "symbol": "ANWARGALV",
-   "ltp": 109.0
+   "ltp": 109.1
   },
   {
    "symbol": "AOL",
-   "ltp": 13.8
+   "ltp": 15.1
   },
   {
    "symbol": "APEXFOODS",
-   "ltp": 405.8
+   "ltp": 402.0
   },
   {
    "symbol": "APEXFOOT",
-   "ltp": 169.2
+   "ltp": 167.0
   },
   {
    "symbol": "APEXSPINN",
-   "ltp": 477.9
+   "ltp": 452.9
   },
   {
    "symbol": "APEXTANRY",
-   "ltp": 79.9
+   "ltp": 79.2
   },
   {
    "symbol": "APOLOISPAT",
@@ -146,39 +146,39 @@
   },
   {
    "symbol": "ARAMIT",
-   "ltp": 164.7
+   "ltp": 168.6
   },
   {
    "symbol": "ARAMITCEM",
-   "ltp": 9.7
+   "ltp": 9.6
   },
   {
    "symbol": "ARGONDENIM",
-   "ltp": 26.1
+   "ltp": 25.8
   },
   {
    "symbol": "ASIAINS",
-   "ltp": 54.4
+   "ltp": 59.8
   },
   {
    "symbol": "ASIAPACINS",
-   "ltp": 54.1
+   "ltp": 58.5
   },
   {
    "symbol": "ASIATICLAB",
-   "ltp": 140.7
+   "ltp": 136.0
   },
   {
    "symbol": "ATLASBANG",
-   "ltp": 73.9
+   "ltp": 73.8
   },
   {
    "symbol": "AZIZPIPES",
-   "ltp": 91.9
+   "ltp": 92.3
   },
   {
    "symbol": "BANGAS",
-   "ltp": 129.1
+   "ltp": 128.7
   },
   {
    "symbol": "BANKASIA",
@@ -186,35 +186,35 @@
   },
   {
    "symbol": "BARKAPOWER",
-   "ltp": 10.4
+   "ltp": 11.3
   },
   {
    "symbol": "BATASHOE",
-   "ltp": 901.6
+   "ltp": 905.0
   },
   {
    "symbol": "BATBC",
-   "ltp": 178.7
+   "ltp": 180.9
   },
   {
    "symbol": "BAYLEASING",
-   "ltp": 3.9
+   "ltp": 4.0
   },
   {
    "symbol": "BBS",
-   "ltp": 8.9
+   "ltp": 9.0
   },
   {
    "symbol": "BBSCABLES",
-   "ltp": 19.2
+   "ltp": 18.8
   },
   {
    "symbol": "BDAUTOCA",
-   "ltp": 211.1
+   "ltp": 207.3
   },
   {
    "symbol": "BDCOM",
-   "ltp": 33.1
+   "ltp": 33.9
   },
   {
    "symbol": "BDFINANCE",
@@ -222,75 +222,75 @@
   },
   {
    "symbol": "BDLAMPS",
-   "ltp": 207.7
+   "ltp": 202.6
   },
   {
    "symbol": "BDSERVICE",
-   "ltp": 5.2
+   "ltp": 0.0
   },
   {
    "symbol": "BDTHAI",
-   "ltp": 10.7
+   "ltp": 10.8
   },
   {
    "symbol": "BDTHAIFOOD",
-   "ltp": 22.5
+   "ltp": 22.2
   },
   {
    "symbol": "BDWELDING",
-   "ltp": 11.2
+   "ltp": 11.3
   },
   {
    "symbol": "BEACHHATCH",
-   "ltp": 22.7
-  },
-  {
-   "symbol": "BEACONPHAR",
-   "ltp": 95.4
-  },
-  {
-   "symbol": "BENGALWTL",
-   "ltp": 27.1
-  },
-  {
-   "symbol": "BERGERPBL",
-   "ltp": 1508.6
-  },
-  {
-   "symbol": "BESTHLDNG",
-   "ltp": 16.8
-  },
-  {
-   "symbol": "BEXIMCO",
    "ltp": 23.0
   },
   {
+   "symbol": "BEACONPHAR",
+   "ltp": 95.7
+  },
+  {
+   "symbol": "BENGALWTL",
+   "ltp": 26.5
+  },
+  {
+   "symbol": "BERGERPBL",
+   "ltp": 1520.0
+  },
+  {
+   "symbol": "BESTHLDNG",
+   "ltp": 17.1
+  },
+  {
+   "symbol": "BEXIMCO",
+   "ltp": 23.2
+  },
+  {
    "symbol": "BGIC",
-   "ltp": 40.6
+   "ltp": 41.3
   },
   {
    "symbol": "BIFC",
-   "ltp": 3.4
+   "ltp": 3.5
   },
   {
    "symbol": "BNIPLC",
-   "ltp": 183.3
+   "ltp": 178.5
   },
   {
    "symbol": "BPML",
-   "ltp": 23.5
+   "ltp": 24.2
   },
   {
    "symbol": "BPPL",
-   "ltp": 23.7
+   "ltp": 24.3
   },
   {
    "symbol": "BRACBANK",
-   "ltp": 67.8
+   "ltp": 68.5
   },
   {
    "symbol": "BSC",
-   "ltp": 112.3
+   "ltp": 0.0
   },
   {
    "symbol": "BSCPLC",
@@ -298,23 +298,23 @@
   },
   {
    "symbol": "BSRMLTD",
-   "ltp": 101.1
+   "ltp": 102.6
   },
   {
    "symbol": "BSRMSTEEL",
-   "ltp": 95.7
+   "ltp": 96.8
   },
   {
    "symbol": "BXPHARMA",
-   "ltp": 140.3
+   "ltp": 139.5
   },
   {
    "symbol": "CAPITECGBF",
-   "ltp": 8.6
+   "ltp": 8.5
   },
   {
    "symbol": "CAPMBDBLMF",
-   "ltp": 7.2
+   "ltp": 0.0
   },
   {
    "symbol": "CAPMIBBLMF",
@@ -322,23 +322,23 @@
   },
   {
    "symbol": "CENTRALINS",
-   "ltp": 53.4
+   "ltp": 55.1
   },
   {
    "symbol": "CENTRALPHL",
-   "ltp": 8.3
+   "ltp": 8.4
   },
   {
    "symbol": "CITYBANK",
-   "ltp": 29.8
+   "ltp": 29.9
   },
   {
    "symbol": "CITYGENINS",
-   "ltp": 137.2
+   "ltp": 136.0
   },
   {
    "symbol": "CLICL",
-   "ltp": 46.9
+   "ltp": 46.6
   },
   {
    "symbol": "CNATEX",
@@ -346,47 +346,47 @@
   },
   {
    "symbol": "CONFIDCEM",
-   "ltp": 66.0
+   "ltp": 66.5
   },
   {
    "symbol": "CONTININS",
-   "ltp": 38.1
+   "ltp": 38.8
   },
   {
    "symbol": "COPPERTECH",
-   "ltp": 27.3
+   "ltp": 26.8
   },
   {
    "symbol": "CROWNCEMNT",
-   "ltp": 64.6
+   "ltp": 65.7
   },
   {
    "symbol": "CRYSTALINS",
-   "ltp": 68.7
+   "ltp": 71.5
   },
   {
    "symbol": "CVOPRL",
-   "ltp": 135.0
+   "ltp": 137.3
   },
   {
    "symbol": "DACCADYE",
-   "ltp": 13.7
+   "ltp": 14.5
   },
   {
    "symbol": "DAFODILCOM",
-   "ltp": 198.7
+   "ltp": 200.0
   },
   {
    "symbol": "DBH",
-   "ltp": 40.1
+   "ltp": 41.0
   },
   {
    "symbol": "DBH1STMF",
-   "ltp": 5.3
+   "ltp": 5.2
   },
   {
    "symbol": "DELTALIFE",
-   "ltp": 78.3
+   "ltp": 77.2
   },
   {
    "symbol": "DELTASPINN",
@@ -394,63 +394,63 @@
   },
   {
    "symbol": "DESCO",
-   "ltp": 24.0
+   "ltp": 24.6
   },
   {
    "symbol": "DESHBANDHU",
-   "ltp": 13.6
+   "ltp": 13.7
   },
   {
    "symbol": "DGIC",
-   "ltp": 40.6
+   "ltp": 42.6
   },
   {
    "symbol": "DHAKABANK",
-   "ltp": 11.6
+   "ltp": 11.7
   },
   {
    "symbol": "DHAKAINS",
-   "ltp": 45.3
+   "ltp": 46.9
   },
   {
    "symbol": "DOMINAGE",
-   "ltp": 81.9
+   "ltp": 82.5
   },
   {
    "symbol": "DOREENPWR",
-   "ltp": 40.0
+   "ltp": 42.7
   },
   {
    "symbol": "DSHGARME",
-   "ltp": 132.7
+   "ltp": 131.5
   },
   {
    "symbol": "DSSL",
-   "ltp": 10.1
+   "ltp": 10.0
   },
   {
    "symbol": "DULAMIACOT",
-   "ltp": 198.7
+   "ltp": 196.7
   },
   {
    "symbol": "DUTCHBANGL",
-   "ltp": 51.4
+   "ltp": 51.3
   },
   {
    "symbol": "EASTERNINS",
-   "ltp": 61.0
+   "ltp": 67.1
   },
   {
    "symbol": "EASTLAND",
-   "ltp": 28.9
+   "ltp": 29.4
   },
   {
    "symbol": "EASTRNLUB",
-   "ltp": 1417.5
+   "ltp": 1420.4
   },
   {
    "symbol": "EBL",
-   "ltp": 24.9
+   "ltp": 25.2
   },
   {
    "symbol": "EBL1STMF",
@@ -458,31 +458,31 @@
   },
   {
    "symbol": "EBLNRBMF",
-   "ltp": 3.1
+   "ltp": 3.2
   },
   {
    "symbol": "ECABLES",
-   "ltp": 105.6
+   "ltp": 107.0
   },
   {
    "symbol": "EGEN",
-   "ltp": 23.5
+   "ltp": 23.8
   },
   {
    "symbol": "EHL",
-   "ltp": 78.2
+   "ltp": 78.6
   },
   {
    "symbol": "EIL",
-   "ltp": 40.4
+   "ltp": 42.7
   },
   {
    "symbol": "EMERALDOIL",
-   "ltp": 27.0
+   "ltp": 26.5
   },
   {
    "symbol": "ENVOYTEX",
-   "ltp": 93.6
+   "ltp": 93.5
   },
   {
    "symbol": "EPGL",
@@ -490,11 +490,11 @@
   },
   {
    "symbol": "ESQUIRENIT",
-   "ltp": 24.1
+   "ltp": 24.0
   },
   {
    "symbol": "ETL",
-   "ltp": 13.3
+   "ltp": 13.1
   },
   {
    "symbol": "EXIM1STMF",
@@ -502,27 +502,27 @@
   },
   {
    "symbol": "EXIMBANK",
-   "ltp": 3.0
+   "ltp": 0.0
   },
   {
    "symbol": "FAMILYTEX",
-   "ltp": 1.8
+   "ltp": 1.7
   },
   {
    "symbol": "FARCHEM",
-   "ltp": 19.4
+   "ltp": 19.1
   },
   {
    "symbol": "FAREASTFIN",
-   "ltp": 2.1
+   "ltp": 0.0
   },
   {
    "symbol": "FAREASTLIF",
-   "ltp": 16.4
+   "ltp": 16.6
   },
   {
    "symbol": "FASFIN",
-   "ltp": 2.5
+   "ltp": 0.0
   },
   {
    "symbol": "FBFIF",
@@ -530,31 +530,31 @@
   },
   {
    "symbol": "FEDERALINS",
-   "ltp": 27.6
+   "ltp": 28.0
   },
   {
    "symbol": "FEKDIL",
-   "ltp": 22.6
+   "ltp": 22.5
   },
   {
    "symbol": "FINEFOODS",
-   "ltp": 455.9
+   "ltp": 454.9
   },
   {
    "symbol": "FIRSTFIN",
-   "ltp": 3.8
+   "ltp": 3.9
   },
   {
    "symbol": "FIRSTSBANK",
-   "ltp": 1.9
+   "ltp": 0.0
   },
   {
    "symbol": "FORTUNE",
-   "ltp": 13.0
+   "ltp": 13.1
   },
   {
    "symbol": "FUWANGCER",
-   "ltp": 11.2
+   "ltp": 11.4
   },
   {
    "symbol": "FUWANGFOOD",
@@ -562,39 +562,39 @@
   },
   {
    "symbol": "GBBPOWER",
-   "ltp": 13.1
+   "ltp": 13.4
   },
   {
    "symbol": "GEMINISEA",
-   "ltp": 91.1
+   "ltp": 91.4
   },
   {
    "symbol": "GENEXIL",
-   "ltp": 36.4
+   "ltp": 36.6
   },
   {
    "symbol": "GENNEXT",
-   "ltp": 2.3
+   "ltp": 2.4
   },
   {
    "symbol": "GHAIL",
-   "ltp": 12.6
+   "ltp": 12.9
   },
   {
    "symbol": "GHCL",
-   "ltp": 18.5
+   "ltp": 18.8
   },
   {
    "symbol": "GIB",
-   "ltp": 1.7
+   "ltp": 0.0
   },
   {
    "symbol": "GLDNJMF",
-   "ltp": 13.2
+   "ltp": 12.8
   },
   {
    "symbol": "GLOBALINS",
-   "ltp": 43.6
+   "ltp": 44.7
   },
   {
    "symbol": "GOLDENSON",
@@ -602,19 +602,19 @@
   },
   {
    "symbol": "GP",
-   "ltp": 233.1
+   "ltp": 233.0
   },
   {
    "symbol": "GPHISPAT",
-   "ltp": 15.5
+   "ltp": 15.7
   },
   {
    "symbol": "GQBALLPEN",
-   "ltp": 608.9
+   "ltp": 600.0
   },
   {
    "symbol": "GRAMEENS2",
-   "ltp": 12.1
+   "ltp": 12.2
   },
   {
    "symbol": "GREENDELMF",
@@ -622,23 +622,23 @@
   },
   {
    "symbol": "GREENDELT",
-   "ltp": 61.0
+   "ltp": 62.8
   },
   {
    "symbol": "GSPFINANCE",
-   "ltp": 3.0
+   "ltp": 3.1
   },
   {
    "symbol": "HAKKANIPUL",
-   "ltp": 65.7
+   "ltp": 66.8
   },
   {
    "symbol": "HAMI",
-   "ltp": 137.7
+   "ltp": 139.0
   },
   {
    "symbol": "HEIDELBCEM",
-   "ltp": 199.2
+   "ltp": 199.0
   },
   {
    "symbol": "HFL",
@@ -646,19 +646,19 @@
   },
   {
    "symbol": "HRTEX",
-   "ltp": 19.1
+   "ltp": 19.7
   },
   {
    "symbol": "HWAWELLTEX",
-   "ltp": 102.4
+   "ltp": 99.9
   },
   {
    "symbol": "IBNSINA",
-   "ltp": 302.8
+   "ltp": 300.0
   },
   {
    "symbol": "IBP",
-   "ltp": 13.8
+   "ltp": 13.9
   },
   {
    "symbol": "ICB",
@@ -666,31 +666,31 @@
   },
   {
    "symbol": "ICB3RDNRB",
-   "ltp": 6.2
+   "ltp": 6.1
   },
   {
    "symbol": "ICBAGRANI1",
-   "ltp": 8.4
+   "ltp": 8.3
   },
   {
    "symbol": "ICBAMCL2ND",
-   "ltp": 15.3
+   "ltp": 14.5
   },
   {
    "symbol": "ICBEPMF1S1",
-   "ltp": 7.3
+   "ltp": 7.0
   },
   {
    "symbol": "ICBIBANK",
-   "ltp": 2.3
+   "ltp": 2.4
   },
   {
    "symbol": "ICBSONALI1",
-   "ltp": 7.1
+   "ltp": 7.0
   },
   {
    "symbol": "ICICL",
-   "ltp": 39.9
+   "ltp": 41.1
   },
   {
    "symbol": "IDLC",
@@ -698,11 +698,11 @@
   },
   {
    "symbol": "IFADAUTOS",
-   "ltp": 24.8
+   "ltp": 24.4
   },
   {
    "symbol": "IFIC",
-   "ltp": 5.0
+   "ltp": 4.8
   },
   {
    "symbol": "IFIC1STMF",
@@ -714,27 +714,27 @@
   },
   {
    "symbol": "ILFSL",
-   "ltp": 2.1
+   "ltp": 0.0
   },
   {
    "symbol": "INDEXAGRO",
-   "ltp": 69.3
+   "ltp": 69.4
   },
   {
    "symbol": "INTECH",
-   "ltp": 23.9
+   "ltp": 24.2
   },
   {
    "symbol": "INTRACO",
-   "ltp": 26.6
+   "ltp": 26.8
   },
   {
    "symbol": "IPDC",
-   "ltp": 29.2
+   "ltp": 29.1
   },
   {
    "symbol": "ISLAMIBANK",
-   "ltp": 24.7
+   "ltp": 24.4
   },
   {
    "symbol": "ISLAMICFIN",
@@ -742,55 +742,55 @@
   },
   {
    "symbol": "ISLAMIINS",
-   "ltp": 63.2
+   "ltp": 63.8
   },
   {
    "symbol": "ISNLTD",
-   "ltp": 40.7
+   "ltp": 41.0
   },
   {
    "symbol": "ITC",
-   "ltp": 59.4
+   "ltp": 61.4
   },
   {
    "symbol": "JAMUNABANK",
-   "ltp": 26.0
+   "ltp": 26.2
   },
   {
    "symbol": "JAMUNAOIL",
-   "ltp": 161.6
+   "ltp": 162.7
   },
   {
    "symbol": "JANATAINS",
-   "ltp": 41.9
+   "ltp": 42.2
   },
   {
    "symbol": "JHRML",
-   "ltp": 40.5
+   "ltp": 41.0
   },
   {
    "symbol": "JMISMDL",
-   "ltp": 146.8
+   "ltp": 144.6
   },
   {
    "symbol": "JUTESPINN",
-   "ltp": 179.3
+   "ltp": 178.0
   },
   {
    "symbol": "KARNAPHULI",
-   "ltp": 54.8
+   "ltp": 56.6
   },
   {
    "symbol": "KAY&QUE",
-   "ltp": 374.5
+   "ltp": 369.0
   },
   {
    "symbol": "KBPPWBIL",
-   "ltp": 30.7
+   "ltp": 31.0
   },
   {
    "symbol": "KDSALTD",
-   "ltp": 51.1
+   "ltp": 50.2
   },
   {
    "symbol": "KEYACOSMET",
@@ -798,55 +798,55 @@
   },
   {
    "symbol": "KOHINOOR",
-   "ltp": 455.6
+   "ltp": 454.5
   },
   {
    "symbol": "KPCL",
-   "ltp": 10.0
+   "ltp": 10.4
   },
   {
    "symbol": "KPPL",
-   "ltp": 13.9
+   "ltp": 14.1
   },
   {
    "symbol": "KTL",
-   "ltp": 16.6
+   "ltp": 17.2
   },
   {
    "symbol": "LANKABAFIN",
-   "ltp": 13.5
+   "ltp": 13.8
   },
   {
    "symbol": "LEGACYFOOT",
-   "ltp": 66.2
+   "ltp": 65.8
   },
   {
    "symbol": "LHB",
-   "ltp": 50.0
+   "ltp": 50.6
   },
   {
    "symbol": "LIBRAINFU",
-   "ltp": 569.4
+   "ltp": 590.1
   },
   {
    "symbol": "LINDEBD",
-   "ltp": 631.3
+   "ltp": 633.0
   },
   {
    "symbol": "LOVELLO",
-   "ltp": 49.2
+   "ltp": 49.7
   },
   {
    "symbol": "LRBDL",
-   "ltp": 12.4
+   "ltp": 12.7
   },
   {
    "symbol": "LRGLOBMF1",
-   "ltp": 4.3
+   "ltp": 4.2
   },
   {
    "symbol": "MAGURAPLEX",
-   "ltp": 71.5
+   "ltp": 73.2
   },
   {
    "symbol": "MAKSONSPIN",
@@ -854,15 +854,15 @@
   },
   {
    "symbol": "MALEKSPIN",
-   "ltp": 78.4
+   "ltp": 83.7
   },
   {
    "symbol": "MARICO",
-   "ltp": 2545.3
+   "ltp": 2550.0
   },
   {
    "symbol": "MATINSPINN",
-   "ltp": 193.7
+   "ltp": 201.0
   },
   {
    "symbol": "MBL1STMF",
@@ -870,15 +870,15 @@
   },
   {
    "symbol": "MEGCONMILK",
-   "ltp": 35.9
+   "ltp": 34.8
   },
   {
    "symbol": "MEGHNACEM",
-   "ltp": 30.3
+   "ltp": 30.9
   },
   {
    "symbol": "MEGHNAINS",
-   "ltp": 36.3
+   "ltp": 37.3
   },
   {
    "symbol": "MEGHNALIFE",
@@ -886,7 +886,7 @@
   },
   {
    "symbol": "MEGHNAPET",
-   "ltp": 81.7
+   "ltp": 82.4
   },
   {
    "symbol": "MERCANBANK",
@@ -894,15 +894,15 @@
   },
   {
    "symbol": "MERCINS",
-   "ltp": 42.6
+   "ltp": 43.4
   },
   {
    "symbol": "METROSPIN",
-   "ltp": 8.8
+   "ltp": 8.9
   },
   {
    "symbol": "MHSML",
-   "ltp": 20.1
+   "ltp": 19.9
   },
   {
    "symbol": "MIDASFIN",
@@ -910,23 +910,23 @@
   },
   {
    "symbol": "MIDLANDBNK",
-   "ltp": 18.4
+   "ltp": 18.2
   },
   {
    "symbol": "MIRACLEIND",
-   "ltp": 30.2
+   "ltp": 30.8
   },
   {
    "symbol": "MIRAKHTER",
-   "ltp": 28.3
+   "ltp": 28.2
   },
   {
    "symbol": "MITHUNKNIT",
-   "ltp": 17.0
+   "ltp": 16.4
   },
   {
    "symbol": "MJLBD",
-   "ltp": 86.0
+   "ltp": 86.8
   },
   {
    "symbol": "MLDYEING",
@@ -934,39 +934,39 @@
   },
   {
    "symbol": "MONNOAGML",
-   "ltp": 251.8
+   "ltp": 254.1
   },
   {
    "symbol": "MONNOCERA",
-   "ltp": 66.3
+   "ltp": 68.3
   },
   {
    "symbol": "MONNOFABR",
-   "ltp": 19.2
+   "ltp": 18.9
   },
   {
    "symbol": "MONOSPOOL",
-   "ltp": 102.7
+   "ltp": 105.2
   },
   {
    "symbol": "MPETROLEUM",
-   "ltp": 197.7
+   "ltp": 198.5
   },
   {
    "symbol": "MTB",
-   "ltp": 11.7
+   "ltp": 11.9
   },
   {
    "symbol": "NAHEEACP",
-   "ltp": 37.6
+   "ltp": 37.4
   },
   {
    "symbol": "NATLIFEINS",
-   "ltp": 103.8
+   "ltp": 103.1
   },
   {
    "symbol": "NAVANACNG",
-   "ltp": 22.6
+   "ltp": 22.1
   },
   {
    "symbol": "NAVANAPHAR",
@@ -974,43 +974,43 @@
   },
   {
    "symbol": "NBL",
-   "ltp": 3.0
+   "ltp": 3.2
   },
   {
    "symbol": "NCCBANK",
-   "ltp": 15.8
+   "ltp": 15.9
   },
   {
    "symbol": "NCCBLMF1",
-   "ltp": 6.5
+   "ltp": 6.4
   },
   {
    "symbol": "NEWLINE",
-   "ltp": 4.4
+   "ltp": 4.5
   },
   {
    "symbol": "NFML",
-   "ltp": 15.0
+   "ltp": 15.2
   },
   {
    "symbol": "NHFIL",
-   "ltp": 27.2
+   "ltp": 27.3
   },
   {
    "symbol": "NITOLINS",
-   "ltp": 58.6
+   "ltp": 60.0
   },
   {
    "symbol": "NORTHERN",
-   "ltp": 84.9
+   "ltp": 86.8
   },
   {
    "symbol": "NORTHRNINS",
-   "ltp": 37.9
+   "ltp": 38.7
   },
   {
    "symbol": "NPOLYMER",
-   "ltp": 30.6
+   "ltp": 31.0
   },
   {
    "symbol": "NRBBANK",
@@ -1018,15 +1018,15 @@
   },
   {
    "symbol": "NRBCBANK",
-   "ltp": 8.6
+   "ltp": 8.7
   },
   {
    "symbol": "NTC",
-   "ltp": 145.2
+   "ltp": 145.4
   },
   {
    "symbol": "NTLTUBES",
-   "ltp": 59.0
+   "ltp": 59.5
   },
   {
    "symbol": "NURANI",
@@ -1034,23 +1034,23 @@
   },
   {
    "symbol": "OAL",
-   "ltp": 5.8
+   "ltp": 6.0
   },
   {
    "symbol": "OIMEX",
-   "ltp": 15.4
+   "ltp": 15.5
   },
   {
    "symbol": "OLYMPIC",
-   "ltp": 138.3
+   "ltp": 139.5
   },
   {
    "symbol": "ONEBANKPLC",
-   "ltp": 7.5
+   "ltp": 7.6
   },
   {
    "symbol": "ORIONINFU",
-   "ltp": 194.9
+   "ltp": 192.5
   },
   {
    "symbol": "ORIONPHARM",
@@ -1058,19 +1058,19 @@
   },
   {
    "symbol": "PADMALIFE",
-   "ltp": 14.5
+   "ltp": 14.6
   },
   {
    "symbol": "PADMAOIL",
-   "ltp": 182.6
+   "ltp": 183.1
   },
   {
    "symbol": "PARAMOUNT",
-   "ltp": 62.1
+   "ltp": 65.7
   },
   {
    "symbol": "PDL",
-   "ltp": 4.8
+   "ltp": 4.7
   },
   {
    "symbol": "PENINSULA",
@@ -1078,19 +1078,19 @@
   },
   {
    "symbol": "PEOPLESINS",
-   "ltp": 63.4
+   "ltp": 65.7
   },
   {
    "symbol": "PF1STMF",
-   "ltp": 10.1
+   "ltp": 10.0
   },
   {
    "symbol": "PHARMAID",
-   "ltp": 480.5
+   "ltp": 482.0
   },
   {
    "symbol": "PHENIXINS",
-   "ltp": 48.2
+   "ltp": 49.8
   },
   {
    "symbol": "PHOENIXFIN",
@@ -1098,11 +1098,11 @@
   },
   {
    "symbol": "PHPMF1",
-   "ltp": 3.3
+   "ltp": 3.2
   },
   {
    "symbol": "PIONEERINS",
-   "ltp": 64.2
+   "ltp": 65.9
   },
   {
    "symbol": "PLFSL",
@@ -1114,27 +1114,27 @@
   },
   {
    "symbol": "POPULARLIF",
-   "ltp": 53.5
+   "ltp": 53.3
   },
   {
    "symbol": "POWERGRID",
-   "ltp": 35.8
+   "ltp": 36.6
   },
   {
    "symbol": "PRAGATIINS",
-   "ltp": 73.8
+   "ltp": 74.9
   },
   {
    "symbol": "PRAGATILIF",
-   "ltp": 139.2
+   "ltp": 140.6
   },
   {
    "symbol": "PREMIERBAN",
-   "ltp": 6.5
+   "ltp": 6.3
   },
   {
    "symbol": "PREMIERCEM",
-   "ltp": 37.5
+   "ltp": 37.8
   },
   {
    "symbol": "PREMIERLEA",
@@ -1142,47 +1142,47 @@
   },
   {
    "symbol": "PRIME1ICBA",
-   "ltp": 6.1
+   "ltp": 6.2
   },
   {
    "symbol": "PRIMEBANK",
-   "ltp": 33.8
+   "ltp": 34.1
   },
   {
    "symbol": "PRIMEFIN",
-   "ltp": 2.3
+   "ltp": 2.4
   },
   {
    "symbol": "PRIMEINSUR",
-   "ltp": 48.5
+   "ltp": 49.9
   },
   {
    "symbol": "PRIMELIFE",
-   "ltp": 37.7
+   "ltp": 37.8
   },
   {
    "symbol": "PRIMETEX",
-   "ltp": 17.6
+   "ltp": 17.2
   },
   {
    "symbol": "PROGRESLIF",
-   "ltp": 33.9
+   "ltp": 34.1
   },
   {
    "symbol": "PROVATIINS",
-   "ltp": 52.8
+   "ltp": 54.1
   },
   {
    "symbol": "PTL",
-   "ltp": 76.0
+   "ltp": 75.2
   },
   {
    "symbol": "PUBALIBANK",
-   "ltp": 53.2
+   "ltp": 53.6
   },
   {
    "symbol": "PURABIGEN",
-   "ltp": 32.5
+   "ltp": 33.1
   },
   {
    "symbol": "QUASEMIND",
@@ -1194,51 +1194,51 @@
   },
   {
    "symbol": "RAHIMAFOOD",
-   "ltp": 70.9
+   "ltp": 72.8
   },
   {
    "symbol": "RAHIMTEXT",
-   "ltp": 179.1
+   "ltp": 179.0
   },
   {
    "symbol": "RAKCERAMIC",
-   "ltp": 27.1
+   "ltp": 27.0
   },
   {
    "symbol": "RANFOUNDRY",
-   "ltp": 143.9
+   "ltp": 144.2
   },
   {
    "symbol": "RDFOOD",
-   "ltp": 24.4
+   "ltp": 24.8
   },
   {
    "symbol": "RECKITTBEN",
-   "ltp": 3133.1
+   "ltp": 3130.2
   },
   {
    "symbol": "REGENTTEX",
-   "ltp": 6.3
+   "ltp": 6.1
   },
   {
    "symbol": "RELIANCE1",
-   "ltp": 12.3
+   "ltp": 12.1
   },
   {
    "symbol": "RELIANCINS",
-   "ltp": 93.5
+   "ltp": 96.0
   },
   {
    "symbol": "RENATA",
-   "ltp": 458.6
+   "ltp": 456.6
   },
   {
    "symbol": "RENWICKJA",
-   "ltp": 760.4
+   "ltp": 752.1
   },
   {
    "symbol": "REPUBLIC",
-   "ltp": 40.0
+   "ltp": 41.2
   },
   {
    "symbol": "RINGSHINE",
@@ -1246,79 +1246,79 @@
   },
   {
    "symbol": "ROBI",
-   "ltp": 31.2
+   "ltp": 31.3
   },
   {
    "symbol": "RSRMSTEEL",
-   "ltp": 6.9
+   "ltp": 6.8
   },
   {
    "symbol": "RUNNERAUTO",
-   "ltp": 55.6
+   "ltp": 56.4
   },
   {
    "symbol": "RUPALIBANK",
-   "ltp": 15.5
+   "ltp": 15.8
   },
   {
    "symbol": "RUPALIINS",
-   "ltp": 29.3
+   "ltp": 30.4
   },
   {
    "symbol": "RUPALILIFE",
-   "ltp": 79.1
+   "ltp": 79.0
   },
   {
    "symbol": "SAFKOSPINN",
-   "ltp": 26.5
+   "ltp": 25.9
   },
   {
    "symbol": "SAIFPOWER",
-   "ltp": 6.5
+   "ltp": 6.8
   },
   {
    "symbol": "SAIHAMCOT",
-   "ltp": 26.4
+   "ltp": 26.5
   },
   {
    "symbol": "SAIHAMTEX",
-   "ltp": 55.1
+   "ltp": 57.0
   },
   {
    "symbol": "SALAMCRST",
-   "ltp": 12.7
+   "ltp": 12.6
   },
   {
    "symbol": "SALVO",
-   "ltp": 30.2
+   "ltp": 31.1
   },
   {
    "symbol": "SAMATALETH",
-   "ltp": 99.6
+   "ltp": 99.5
   },
   {
    "symbol": "SAMORITA",
-   "ltp": 111.3
+   "ltp": 116.3
   },
   {
    "symbol": "SANDHANINS",
-   "ltp": 24.5
+   "ltp": 24.3
   },
   {
    "symbol": "SAPORTL",
-   "ltp": 62.1
+   "ltp": 62.0
   },
   {
    "symbol": "SAVAREFR",
-   "ltp": 215.5
+   "ltp": 0.0
   },
   {
    "symbol": "SBACBANK",
-   "ltp": 6.0
+   "ltp": 6.2
   },
   {
    "symbol": "SEAPEARL",
-   "ltp": 31.4
+   "ltp": 0.0
   },
   {
    "symbol": "SEMLFBSLGF",
@@ -1326,67 +1326,67 @@
   },
   {
    "symbol": "SEMLIBBLSF",
-   "ltp": 7.8
+   "ltp": 0.0
   },
   {
    "symbol": "SHAHJABANK",
-   "ltp": 17.9
+   "ltp": 18.1
   },
   {
    "symbol": "SHARPIND",
-   "ltp": 14.8
+   "ltp": 14.7
   },
   {
    "symbol": "SHASHADNIM",
-   "ltp": 27.0
+   "ltp": 26.8
   },
   {
    "symbol": "SHEPHERD",
-   "ltp": 13.9
+   "ltp": 13.6
   },
   {
    "symbol": "SHURWID",
-   "ltp": 4.6
+   "ltp": 4.8
   },
   {
    "symbol": "SHYAMPSUG",
-   "ltp": 278.0
+   "ltp": 285.0
   },
   {
    "symbol": "SIBL",
-   "ltp": 3.0
+   "ltp": 0.0
   },
   {
    "symbol": "SICL",
-   "ltp": 50.2
+   "ltp": 54.8
   },
   {
    "symbol": "SILCOPHL",
-   "ltp": 15.7
+   "ltp": 15.8
   },
   {
    "symbol": "SILVAPHL",
-   "ltp": 12.4
+   "ltp": 12.5
   },
   {
    "symbol": "SIMTEX",
-   "ltp": 35.8
+   "ltp": 37.3
   },
   {
    "symbol": "SINGERBD",
-   "ltp": 60.8
+   "ltp": 61.4
   },
   {
    "symbol": "SINOBANGLA",
-   "ltp": 53.2
+   "ltp": 53.4
   },
   {
    "symbol": "SIPLC",
-   "ltp": 170.0
+   "ltp": 171.9
   },
   {
    "symbol": "SKTRIMS",
-   "ltp": 13.3
+   "ltp": 13.4
   },
   {
    "symbol": "SONALIANSH",
@@ -1394,39 +1394,39 @@
   },
   {
    "symbol": "SONALILIFE",
-   "ltp": 81.4
+   "ltp": 80.2
   },
   {
    "symbol": "SONALIPAPR",
-   "ltp": 189.8
+   "ltp": 190.0
   },
   {
    "symbol": "SONARBAINS",
-   "ltp": 40.6
+   "ltp": 41.7
   },
   {
    "symbol": "SONARGAON",
-   "ltp": 174.2
+   "ltp": 172.6
   },
   {
    "symbol": "SOUTHEASTB",
-   "ltp": 11.6
+   "ltp": 11.8
   },
   {
    "symbol": "SPCERAMICS",
-   "ltp": 33.9
+   "ltp": 33.0
   },
   {
    "symbol": "SPCL",
-   "ltp": 62.9
+   "ltp": 65.1
   },
   {
    "symbol": "SQUARETEXT",
-   "ltp": 68.6
+   "ltp": 68.5
   },
   {
    "symbol": "SQURPHARMA",
-   "ltp": 212.4
+   "ltp": 212.7
   },
   {
    "symbol": "SSSTEEL",
@@ -1434,59 +1434,59 @@
   },
   {
    "symbol": "STANCERAM",
-   "ltp": 56.2
+   "ltp": 56.5
   },
   {
    "symbol": "STANDARINS",
-   "ltp": 49.9
+   "ltp": 50.9
   },
   {
    "symbol": "STANDBANKL",
-   "ltp": 4.1
+   "ltp": 4.2
   },
   {
    "symbol": "STYLECRAFT",
-   "ltp": 61.8
+   "ltp": 60.1
   },
   {
    "symbol": "SUMITPOWER",
-   "ltp": 16.1
+   "ltp": 17.7
   },
   {
    "symbol": "SUNLIFEINS",
-   "ltp": 49.1
+   "ltp": 48.9
   },
   {
    "symbol": "TAKAFULINS",
-   "ltp": 46.4
+   "ltp": 47.2
   },
   {
    "symbol": "TALLUSPIN",
-   "ltp": 5.9
+   "ltp": 6.0
   },
   {
    "symbol": "TAMIJTEX",
-   "ltp": 114.6
+   "ltp": 120.3
   },
   {
    "symbol": "TECHNODRUG",
-   "ltp": 40.2
+   "ltp": 39.4
   },
   {
    "symbol": "TILIL",
-   "ltp": 43.9
+   "ltp": 44.5
   },
   {
    "symbol": "TITASGAS",
-   "ltp": 22.9
+   "ltp": 23.4
   },
   {
    "symbol": "TOSRIFA",
-   "ltp": 21.4
+   "ltp": 21.1
   },
   {
    "symbol": "TRUSTB1MF",
-   "ltp": 3.3
+   "ltp": 3.4
   },
   {
    "symbol": "TRUSTBANK",
@@ -1494,83 +1494,83 @@
   },
   {
    "symbol": "TUNGHAI",
-   "ltp": 6.3
+   "ltp": 6.0
   },
   {
    "symbol": "UCB",
-   "ltp": 8.6
+   "ltp": 8.7
   },
   {
    "symbol": "UNILEVERCL",
-   "ltp": 1707.4
+   "ltp": 1713.5
   },
   {
    "symbol": "UNIONBANK",
-   "ltp": 1.5
+   "ltp": 0.0
   },
   {
    "symbol": "UNIONCAP",
-   "ltp": 4.8
+   "ltp": 4.9
   },
   {
    "symbol": "UNIONINS",
-   "ltp": 45.8
+   "ltp": 47.0
   },
   {
    "symbol": "UNIQUEHRL",
-   "ltp": 39.4
+   "ltp": 39.8
   },
   {
    "symbol": "UNITEDFIN",
-   "ltp": 16.9
+   "ltp": 17.1
   },
   {
    "symbol": "UNITEDINS",
-   "ltp": 58.0
+   "ltp": 62.3
   },
   {
    "symbol": "UPGDCL",
-   "ltp": 108.4
+   "ltp": 111.1
   },
   {
    "symbol": "USMANIAGL",
-   "ltp": 51.1
+   "ltp": 49.2
   },
   {
    "symbol": "UTTARABANK",
-   "ltp": 23.0
+   "ltp": 23.1
   },
   {
    "symbol": "UTTARAFIN",
-   "ltp": 10.3
+   "ltp": 10.7
   },
   {
    "symbol": "VAMLBDMF1",
-   "ltp": 7.1
+   "ltp": 0.0
   },
   {
    "symbol": "VAMLRBBF",
-   "ltp": 8.5
+   "ltp": 0.0
   },
   {
    "symbol": "VFSTDL",
-   "ltp": 14.1
+   "ltp": 13.9
   },
   {
    "symbol": "WALTONHIL",
-   "ltp": 315.1
+   "ltp": 317.0
   },
   {
    "symbol": "WATACHEM",
-   "ltp": 194.0
+   "ltp": 198.8
   },
   {
    "symbol": "WMSHIPYARD",
-   "ltp": 7.9
+   "ltp": 8.0
   },
   {
    "symbol": "YPL",
-   "ltp": 17.2
+   "ltp": 17.6
   },
   {
    "symbol": "ZAHEENSPIN",
@@ -1578,11 +1578,11 @@
   },
   {
    "symbol": "ZAHINTEX",
-   "ltp": 8.2
+   "ltp": 8.0
   },
   {
    "symbol": "ZEALBANGLA",
-   "ltp": 165.4
+   "ltp": 163.5
   }
  ],
  "indices": [
